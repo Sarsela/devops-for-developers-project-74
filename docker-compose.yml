@@ -1,0 +1,7 @@
+services:
+  app:
+    image: sardemmi/devops-for-developers-project-74-main
+    build:
+      context: .
+      dockerfile: Dockerfile.production
+    command: make test
