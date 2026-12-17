@@ -35,4 +35,6 @@ jobs:
             ${{ secrets.DOCKERHUB_USERNAME }}/devops-for-developers-project-74-main:${{ github.sha }}
 
       - name: Print image digest to summary
-        run: echo "Image digest: ${{ steps.build-push.outputs.digest }}" >> $GITHUB_STEP_SUMMARY
+        run: |
+          echo "Image digest: ${{ steps.build-push.outputs.digest }}" >> $GITHUB_STEP_SUMMARY
+
